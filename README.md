@@ -1,4 +1,4 @@
-# PRODIGY_DS_02
+# Project_02 
 
 ## Task 2: Data Cleaning and Exploratory Data Analysis
 
