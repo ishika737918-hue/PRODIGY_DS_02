@@ -1,4 +1,4 @@
-# Project_02 
+# Titanic_project 
 
 ## Task 2: Data Cleaning and Exploratory Data Analysis
 
